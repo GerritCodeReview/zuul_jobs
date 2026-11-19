@@ -1,13 +1,9 @@
 {
   "checks": {
     "zuul-check:zuul_jobs": {
-      "state": "FAILED",
-      "message": "Change failed",
-      "url": "https://ci.gerritcodereview.com/t/gerrit/buildset/918bda1642f14e1a9968bc78dc395374",
-      "started": "2026-08-23T19:37:08Z",
-      "finished": "2026-08-23T21:18:43Z",
+      "state": "NOT_STARTED",
       "created": "2026-08-23T18:37:37Z",
-      "updated": "2026-08-23T21:18:44Z"
+      "updated": "2026-11-19T22:49:15Z"
     }
   }
 }
