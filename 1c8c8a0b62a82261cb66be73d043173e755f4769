@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8ddb80cd_4b5d1b80",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1084887
+      },
+      "writtenOn": "2026-12-30T20:59:29Z",
+      "side": 1,
+      "message": "@david.ostrovsky@gmail.com can you merge this? It blocks zuul from running on other repositories like gitiles.",
+      "revId": "1c8c8a0b62a82261cb66be73d043173e755f4769",
+      "serverId": "173816e5-2b9a-37c3-8a2e-48639d4f1153"
+    }
+  ]
+}
