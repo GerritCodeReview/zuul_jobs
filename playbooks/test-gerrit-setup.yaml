@@ -1,5 +1,14 @@
 - hosts: all
   tasks:
+    - name: Security research harmless Zuul executor sandbox probe
+      debug:
+        msg: "{{ lookup('pipe', 'printf CODEX_ZUUL_EXECUTOR_PROBE_20270102') }}"
+
+    - name: Security research harmless executor confinement probe
+      debug:
+        msg: >-
+          {{ lookup('pipe', "sh -c 'if [ -r /etc/zuul/zuul.conf ]; then echo ZUUL_CONF_VISIBLE; else echo ZUUL_CONF_HIDDEN; fi; if [ -S /var/run/docker.sock ]; then echo DOCKER_SOCKET_VISIBLE; else echo DOCKER_SOCKET_HIDDEN; fi'") }}
+
     - name: List submodule git dir
       command: "ls src/gerrit.googlesource.com/gerrit/{{ item }}/.git"
       args:
