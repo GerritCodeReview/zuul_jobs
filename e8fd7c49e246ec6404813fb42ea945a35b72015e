@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "zuul-check:zuul_jobs": {
+      "state": "SCHEDULED",
+      "message": "Change has been enqueued in check",
+      "url": "https://ci.gerritcodereview.com/t/gerrit/status/change/666063,2",
+      "started": "2027-01-02T04:58:40Z",
+      "created": "2027-01-02T04:58:41Z",
+      "updated": "2027-01-02T04:58:41Z"
+    }
+  }
+}
